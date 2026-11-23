@@ -1,0 +1,59 @@
+# Autofilled by tools/new_project_layout/probe_disc.py from your legal dump.
+# Review before shipping. Runtime quirks / overlay seeds still need hand work.
+
+[game]
+name = "Tomb Raider II - Starring Lara Croft"
+id = "SLUS-00437"
+players = 1
+exe = "disc/SLUS_004.37"
+disc = "disc/Tomb Raider II - Starring Lara Croft (USA) (Rev 3).cue"
+discs = ["disc/Tomb Raider II - Starring Lara Croft (USA) (Rev 3).cue"]
+disc_serials = ["SLUS-00437"]
+load_address = "0x80010000"
+entry_pc = "0x80013D6C"
+text_size = "0x00005800"
+stack_base = "0x801FFFF0"
+
+# Digests are for data Track 01 (first BINARY FILE / TRACK 01).
+[prepare_disc]
+out_dir = "disc"
+bin_name = "Tomb Raider II - Starring Lara Croft (USA) (Rev 3) (Track 1).bin"
+cue_name = "Tomb Raider II - Starring Lara Croft (USA) (Rev 3).cue"
+boot_exe = "SLUS_004.37"
+known_sizes = [297151680]
+known_md5 = [
+  "93a2c07c3e0595721dffd514487ceccf",
+]
+known_sha1 = [
+  "5ac3b935ba2cf4f225a328540c4bdfc38d9cb087",
+]
+known_crc32 = [
+  "b657959a",
+]
+
+[recompiler]
+bios_config = "psxrecomp/bios/SCPH1001.toml"
+seeds = "seeds/ghidra_funcs.txt"
+out_dir = "generated"
+strict = true
+
+[runtime]
+openbios = false
+bios_hle = false
+window_title = "Tomb Raider II - Starring Lara Croft Recompiled"
+memcard_dir = "saves"
+overlay_cache = true
+
+[video]
+renderer = "opengl"
+aspect_ratio = "4:3"
+
+[controller]
+default_mode = "digital"
+
+# Online mount gate: digests + track count + optional TOC fingerprint
+# (see docs/NETPLAY.md).
+[netplay]
+require_cue = true
+required_tracks = 61
+required_disc_fp = "e62fa00b46f02f82ce65bd13467caad1f31ce6d9e7e74df821226ac5c4abb522"

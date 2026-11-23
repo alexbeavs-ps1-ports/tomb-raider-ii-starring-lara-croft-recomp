@@ -1,0 +1,46 @@
+{
+  "format_version": 1,
+  "game": {
+    "name": "Tomb Raider II - Starring Lara Croft",
+    "id": "SLUS-00437",
+    "boot_exe": "SLUS_004.37"
+  },
+  "marketing": {
+    "description": "",
+    "publisher": "",
+    "year": "",
+    "region": "USA",
+    "players": 1
+  },
+  "rom_identity": {
+    "cue_name": "Tomb Raider II - Starring Lara Croft (USA) (Rev 3).cue",
+    "bin_name": "Tomb Raider II - Starring Lara Croft (USA) (Rev 3) (Track 1).bin",
+    "track_counts": [
+      61
+    ],
+    "require_cue": true,
+    "data_track": {
+      "size": 297151680,
+      "md5": "93a2c07c3e0595721dffd514487ceccf",
+      "sha1": "5ac3b935ba2cf4f225a328540c4bdfc38d9cb087",
+      "crc32": "b657959a"
+    },
+    "disc_fp": "e62fa00b46f02f82ce65bd13467caad1f31ce6d9e7e74df821226ac5c4abb522"
+  },
+  "exe": {
+    "load_address": "0x80010000",
+    "entry_pc": "0x80013D6C",
+    "text_size": "0x00005800",
+    "stack_base": "0x801FFFF0"
+  },
+  "seeds": {
+    "count": 68,
+    "source": "boot_exe_jal"
+  },
+  "warnings": [],
+  "notes": [
+    "entry_pc/load_address/text_size/stack_base taken from PS-X EXE header.",
+    "seeds are first-pass boot-EXE JAL targets (+ entry); expect to grow as overlays / runtime paths are discovered.",
+    "required_disc_fp is psxrecomp-toc-v1 (matches runtime DiscIdentity)."
+  ]
+}
